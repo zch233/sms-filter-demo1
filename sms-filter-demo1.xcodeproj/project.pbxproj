@@ -1,0 +1,337 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1D445A8D2A7B8F00006A95B4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D445A8C2A7B8F00006A95B4 /* AppDelegate.swift */; };
+		1D445A8F2A7B8F00006A95B4 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D445A8E2A7B8F00006A95B4 /* SceneDelegate.swift */; };
+		1D445A912A7B8F00006A95B4 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D445A902A7B8F00006A95B4 /* ViewController.swift */; };
+		1D445A932A7B8F00006A95B4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1D445A922A7B8F00006A95B4 /* Main.storyboard */; };
+		1D445A952A7B8F00006A95B4 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1D445A942A7B8F00006A95B4 /* LaunchScreen.storyboard */; };
+		1D445A972A7B8F00006A95B4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1D445A962A7B8F00006A95B4 /* Assets.xcassets */; };
+		1D445A9B2A7B8F10006A95B4 /* MessageFilterExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D445A9A2A7B8F10006A95B4 /* MessageFilterExtension.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1D445A892A7B8F00006A95B4 /* sms-filter-demo1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "sms-filter-demo1.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1D445A8C2A7B8F00006A95B4 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		1D445A8E2A7B8F00006A95B4 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		1D445A902A7B8F00006A95B4 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		1D445A922A7B8F00006A95B4 /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
+		1D445A942A7B8F00006A95B4 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		1D445A962A7B8F00006A95B4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1D445A982A7B8F00006A95B4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1D445A992A7B8F10006A95B4 /* MessageFilterExtension.appex */ = {isa = PBXFileReference; explicitFileType = wrapper.app-extension; includeInIndex = 0; path = MessageFilterExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1D445A9A2A7B8F10006A95B4 /* MessageFilterExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageFilterExtension.swift; sourceTree = "<group>"; };
+		1D445A9C2A7B8F10006A95B4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1D445A882A7B8F00006A95B4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1D445A982A7B8F10006A95B4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1D445A832A7B8F00006A95B4 = {
+			isa = PBXGroup;
+			children = (
+				1D445A842A7B8F00006A95B4,
+				1D445A972A7B8F10006A95B4,
+				1D445A872A7B8F00006A95B4,
+			);
+			sourceTree = "<group>";
+		};
+		1D445A842A7B8F00006A95B4 = {
+			isa = PBXGroup;
+			children = (
+				1D445A8C2A7B8F00006A95B4,
+				1D445A8E2A7B8F00006A95B4,
+				1D445A902A7B8F00006A95B4,
+				1D445A922A7B8F00006A95B4,
+				1D445A942A7B8F00006A95B4,
+				1D445A962A7B8F00006A95B4,
+				1D445A982A7B8F00006A95B4,
+			);
+			name = sms-filter-demo1;
+			sourceTree = "<group>";
+		};
+		1D445A872A7B8F00006A95B4 = {
+			isa = PBXGroup;
+			children = (
+				1D445A892A7B8F00006A95B4,
+				1D445A992A7B8F10006A95B4,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1D445A972A7B8F10006A95B4 = {
+			isa = PBXGroup;
+			children = (
+				1D445A9A2A7B8F10006A95B4,
+				1D445A9C2A7B8F10006A95B4,
+			);
+			name = MessageFilterExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1D445A852A7B8F00006A95B4 /* sms-filter-demo1 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D445A9D2A7B8F00006A95B4 /* Build configuration list for PBXNativeTarget "sms-filter-demo1" */;
+			buildPhases = (
+				1D445A862A7B8F00006A95B4 /* Sources */,
+				1D445A882A7B8F00006A95B4 /* Frameworks */,
+				1D445A8B2A7B8F00006A95B4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "sms-filter-demo1";
+			productName = "sms-filter-demo1";
+			productReference = 1D445A892A7B8F00006A95B4 /* sms-filter-demo1.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1D445A9A2A7B8F10006A95B4 /* MessageFilterExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D445A9E2A7B8F10006A95B4 /* Build configuration list for PBXNativeTarget "MessageFilterExtension" */;
+			buildPhases = (
+				1D445A9B2A7B8F10006A95B4 /* Sources */,
+				1D445A982A7B8F10006A95B4 /* Frameworks */,
+				1D445A9D2A7B8F10006A95B4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MessageFilterExtension;
+			productName = MessageFilterExtension;
+			productReference = 1D445A992A7B8F10006A95B4 /* MessageFilterExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1D445A822A7B8F00006A95B4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				ORGANIZATIONNAME = "";
+				TargetAttributes = {
+					1D445A852A7B8F00006A95B4 = {
+						CreatedOnToolsVersion = 15.3;
+					};
+					1D445A9A2A7B8F10006A95B4 = {
+						CreatedOnToolsVersion = 15.3;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1D445A8A2A7B8F00006A95B4 /* Build configuration list for PBXProject "sms-filter-demo1" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1D445A832A7B8F00006A95B4;
+			productRefGroup = 1D445A872A7B8F00006A95B4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1D445A852A7B8F00006A95B4 /* sms-filter-demo1 */,
+				1D445A9A2A7B8F10006A95B4 /* MessageFilterExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D445A862A7B8F00006A95B4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D445A8D2A7B8F00006A95B4 /* AppDelegate.swift in Sources */,
+				1D445A8F2A7B8F00006A95B4 /* SceneDelegate.swift in Sources */,
+				1D445A912A7B8F00006A95B4 /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1D445A9B2A7B8F10006A95B4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D445A9B2A7B8F10006A95B4 /* MessageFilterExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		1D445A932A7B8F00006A95B4 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1D445A922A7B8F00006A95B4 /* Main.storyboard */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		1D445A952A7B8F00006A95B4 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1D445A942A7B8F00006A95B4 /* LaunchScreen.storyboard */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1D445A9F2A7B8F00006A95B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "sms-filter-demo1/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.smsfilterdemo1";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				APP_GROUP_ID = "group.com.example.smsfilterdemo1";
+			};
+			name = Debug;
+		};
+		1D445A9F2A7B8F10006A95B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "MessageFilterExtension/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.smsfilterdemo1.MessageFilterExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				APP_GROUP_ID = "group.com.example.smsfilterdemo1";
+			};
+			name = Debug;
+		};
+		1D445A9F2A7B8F20006A95B4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "sms-filter-demo1/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.smsfilterdemo1";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				APP_GROUP_ID = "group.com.example.smsfilterdemo1";
+			};
+			name = Release;
+		};
+		1D445A9F2A7B8F20006A95B4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "MessageFilterExtension/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.smsfilterdemo1.MessageFilterExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				APP_GROUP_ID = "group.com.example.smsfilterdemo1";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D445A8A2A7B8F00006A95B4 /* Build configuration list for PBXProject "sms-filter-demo1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D445A9F2A7B8F00006A95B4 /* Debug */,
+				1D445A9F2A7B8F20006A95B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1D445A9D2A7B8F00006A95B4 /* Build configuration list for PBXNativeTarget "sms-filter-demo1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D445A9F2A7B8F00006A95B4 /* Debug */,
+				1D445A9F2A7B8F20006A95B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1D445A9E2A7B8F10006A95B4 /* Build configuration list for PBXNativeTarget "MessageFilterExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D445A9F2A7B8F10006A95B4 /* Debug */,
+				1D445A9F2A7B8F20006A95B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1D445A822A7B8F00006A95B4 /* Project object */;
+}
